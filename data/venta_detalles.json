@@ -15967,5 +15967,35 @@
     "id": 1218,
     "created_at": "2026-12-01T20:09:13.156Z",
     "updated_at": "2026-12-01T20:09:13.156Z"
+  },
+  {
+    "servicio_id": 11,
+    "asesora_id": 9,
+    "precio_base": 85000,
+    "descuento_porcentaje": 0,
+    "valor_descuento": 0,
+    "precio_final": 85000,
+    "comision_porcentaje": 47,
+    "valor_comision": 39950,
+    "valor_alca": 45050,
+    "venta_id": 643,
+    "id": 1219,
+    "created_at": "2026-12-02T16:56:43.667Z",
+    "updated_at": "2026-12-02T16:56:43.667Z"
+  },
+  {
+    "servicio_id": 2,
+    "asesora_id": 1,
+    "precio_base": 65000,
+    "descuento_porcentaje": 0,
+    "valor_descuento": 0,
+    "precio_final": 65000,
+    "comision_porcentaje": 47,
+    "valor_comision": 30550,
+    "valor_alca": 34450,
+    "venta_id": 643,
+    "id": 1220,
+    "created_at": "2026-12-02T16:56:43.667Z",
+    "updated_at": "2026-12-02T16:56:43.667Z"
   }
 ]
