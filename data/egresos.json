@@ -1348,5 +1348,14 @@
     "id": 150,
     "created_at": "2026-12-01T18:16:10.061Z",
     "updated_at": "2026-12-01T18:16:10.061Z"
+  },
+  {
+    "fecha": "2026-12-02",
+    "categoria_id": 5,
+    "valor": 155700,
+    "notas": "Alcohol x3, exfoliante x2, removedor cuticula x2, removedor esmalte x2, bolsas para pies, esmalte masglo x2",
+    "id": 151,
+    "created_at": "2026-12-02T17:35:16.860Z",
+    "updated_at": "2026-12-02T17:35:16.860Z"
   }
 ]
