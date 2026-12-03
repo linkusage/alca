@@ -14984,13 +14984,13 @@
     "observaciones": "",
     "pagos": [
       {
-        "metodo_pago_id": 1,
-        "monto": 65000,
-        "recargo": 0
+        "metodo_pago_id": 3,
+        "monto": 68250,
+        "recargo": 3250
       }
     ],
-    "total_recargos": 0,
-    "total_cobrado": 65000,
+    "total_recargos": 3250,
+    "total_cobrado": 68250,
     "propinas": [],
     "total_propinas": 0,
     "subtotal": 65000,
@@ -15000,6 +15000,6 @@
     "total_alca": 34450,
     "id": 644,
     "created_at": "2026-12-02T19:51:46.312Z",
-    "updated_at": "2026-12-02T19:51:46.312Z"
+    "updated_at": "2026-12-03T17:25:36.423Z"
   }
 ]
