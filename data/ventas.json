@@ -15081,21 +15081,21 @@
     "pagos": [
       {
         "metodo_pago_id": 2,
-        "monto": 145000,
+        "monto": 160000,
         "recargo": 0
       }
     ],
     "total_recargos": 0,
-    "total_cobrado": 145000,
+    "total_cobrado": 160000,
     "propinas": [],
     "total_propinas": 0,
-    "subtotal": 145000,
+    "subtotal": 160000,
     "total_descuentos": 0,
-    "total_final": 145000,
-    "total_comisiones": 68150,
-    "total_alca": 76850,
+    "total_final": 160000,
+    "total_comisiones": 75200,
+    "total_alca": 84800,
     "id": 648,
     "created_at": "2026-12-03T22:31:39.615Z",
-    "updated_at": "2026-12-03T22:31:39.615Z"
+    "updated_at": "2026-12-04T00:17:24.234Z"
   }
 ]
