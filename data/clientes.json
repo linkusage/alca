@@ -2182,5 +2182,16 @@
     "id": 237,
     "created_at": "2026-12-05T21:27:44.344Z",
     "updated_at": "2026-12-05T21:27:44.344Z"
+  },
+  {
+    "nombre": "Isabelle",
+    "apellido": "Jaramillo",
+    "telefono": "",
+    "email": "",
+    "fecha_nacimiento": "",
+    "alianza_id": null,
+    "id": 238,
+    "created_at": "2026-12-07T20:03:30.101Z",
+    "updated_at": "2026-12-07T20:03:30.101Z"
   }
 ]
