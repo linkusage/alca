@@ -15686,22 +15686,22 @@
     "pagos": [
       {
         "metodo_pago_id": 2,
-        "monto": 160000,
+        "monto": 100000,
         "recargo": 0
       }
     ],
     "total_recargos": 0,
-    "total_cobrado": 160000,
+    "total_cobrado": 100000,
     "propinas": [],
     "total_propinas": 0,
-    "subtotal": 160000,
+    "subtotal": 100000,
     "total_descuentos": 0,
-    "total_final": 160000,
-    "total_comisiones": 75200,
-    "total_alca": 84800,
+    "total_final": 100000,
+    "total_comisiones": 47000,
+    "total_alca": 53000,
     "id": 673,
     "created_at": "2026-12-12T18:09:18.650Z",
-    "updated_at": "2026-12-12T18:09:18.650Z"
+    "updated_at": "2026-12-12T19:28:08.927Z"
   },
   {
     "fecha": "2026-12-12",
