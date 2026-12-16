@@ -1411,5 +1411,14 @@
     "id": 157,
     "created_at": "2026-12-16T16:11:35.117Z",
     "updated_at": "2026-12-16T16:11:35.117Z"
+  },
+  {
+    "fecha": "2026-12-16",
+    "categoria_id": 8,
+    "valor": 28200,
+    "notas": "Servicio realizado a Mariana Posada pies semi (Ana)",
+    "id": 158,
+    "created_at": "2026-12-16T16:12:31.781Z",
+    "updated_at": "2026-12-16T16:12:31.781Z"
   }
 ]
