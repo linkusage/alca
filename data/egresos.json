@@ -1402,5 +1402,14 @@
     "id": 156,
     "created_at": "2026-12-15T18:24:57.431Z",
     "updated_at": "2026-12-15T18:24:57.431Z"
+  },
+  {
+    "fecha": "2026-12-16",
+    "categoria_id": 8,
+    "valor": 42300,
+    "notas": "Servicio a Mariana Posada retoque poly (angie)",
+    "id": 157,
+    "created_at": "2026-12-16T16:11:35.117Z",
+    "updated_at": "2026-12-16T16:11:35.117Z"
   }
 ]
