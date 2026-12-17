@@ -1429,5 +1429,14 @@
     "id": 159,
     "created_at": "2026-12-16T20:30:57.325Z",
     "updated_at": "2026-12-16T20:30:57.325Z"
+  },
+  {
+    "fecha": "2026-12-17",
+    "categoria_id": 2,
+    "valor": 81301,
+    "notas": "Plan internet",
+    "id": 160,
+    "created_at": "2026-12-17T20:16:23.043Z",
+    "updated_at": "2026-12-17T20:16:23.043Z"
   }
 ]
