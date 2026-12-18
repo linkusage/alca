@@ -2226,5 +2226,16 @@
     "id": 241,
     "created_at": "2026-12-17T16:17:35.555Z",
     "updated_at": "2026-12-17T16:17:35.555Z"
+  },
+  {
+    "nombre": "MARICELA",
+    "apellido": "MONSALVE",
+    "telefono": "",
+    "email": "",
+    "fecha_nacimiento": "",
+    "alianza_id": null,
+    "id": 242,
+    "created_at": "2026-12-18T17:25:53.266Z",
+    "updated_at": "2026-12-18T17:25:53.266Z"
   }
 ]
