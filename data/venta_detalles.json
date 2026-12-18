@@ -17576,21 +17576,6 @@
     "updated_at": "2026-12-18T23:24:09.431Z"
   },
   {
-    "servicio_id": 54,
-    "asesora_id": 2,
-    "precio_base": 190000,
-    "descuento_porcentaje": 0,
-    "valor_descuento": 0,
-    "precio_final": 190000,
-    "comision_porcentaje": 50,
-    "valor_comision": 95000,
-    "valor_alca": 95000,
-    "venta_id": 705,
-    "id": 1338,
-    "created_at": "2026-12-18T23:25:03.211Z",
-    "updated_at": "2026-12-18T23:25:03.211Z"
-  },
-  {
     "servicio_id": 11,
     "asesora_id": 9,
     "precio_base": 85000,
