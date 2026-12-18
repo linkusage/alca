@@ -2237,5 +2237,16 @@
     "id": 242,
     "created_at": "2026-12-18T17:25:53.266Z",
     "updated_at": "2026-12-18T17:25:53.266Z"
+  },
+  {
+    "nombre": "ADRIANA",
+    "apellido": "AVENDAÑO",
+    "telefono": "",
+    "email": "",
+    "fecha_nacimiento": "",
+    "alianza_id": null,
+    "id": 243,
+    "created_at": "2026-12-18T22:15:35.999Z",
+    "updated_at": "2026-12-18T22:15:35.999Z"
   }
 ]
