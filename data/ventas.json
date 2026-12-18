@@ -16285,7 +16285,7 @@
     "observaciones": "",
     "pagos": [
       {
-        "metodo_pago_id": 2,
+        "metodo_pago_id": 1,
         "monto": 115000,
         "recargo": 0
       }
@@ -16301,6 +16301,6 @@
     "total_alca": 60950,
     "id": 699,
     "created_at": "2026-12-18T18:48:04.303Z",
-    "updated_at": "2026-12-18T18:48:04.303Z"
+    "updated_at": "2026-12-18T19:11:10.672Z"
   }
 ]
