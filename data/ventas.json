@@ -16417,11 +16417,11 @@
     "subtotal": 190000,
     "total_descuentos": 0,
     "total_final": 190000,
-    "total_comisiones": 95000,
-    "total_alca": 95000,
+    "total_comisiones": 89300,
+    "total_alca": 100700,
     "id": 704,
     "created_at": "2026-12-18T23:24:07.923Z",
-    "updated_at": "2026-12-18T23:24:07.923Z"
+    "updated_at": "2026-12-19T00:00:20.374Z"
   },
   {
     "fecha": "2026-12-18",
