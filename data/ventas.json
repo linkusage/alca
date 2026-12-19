@@ -16441,10 +16441,10 @@
     "subtotal": 190000,
     "total_descuentos": 0,
     "total_final": 190000,
-    "total_comisiones": 89300,
-    "total_alca": 100700,
+    "total_comisiones": 100700,
+    "total_alca": 89300,
     "id": 705,
     "created_at": "2026-12-18T23:25:01.622Z",
-    "updated_at": "2026-12-18T23:59:57.520Z"
+    "updated_at": "2026-12-19T00:14:07.435Z"
   }
 ]
