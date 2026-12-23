@@ -17060,8 +17060,17 @@
     ],
     "total_recargos": 0,
     "total_cobrado": 65000,
-    "propinas": [],
-    "total_propinas": 0,
+    "propinas": [
+      {
+        "asesora_id": 1,
+        "monto": 17500
+      },
+      {
+        "asesora_id": 9,
+        "monto": 17500
+      }
+    ],
+    "total_propinas": 35000,
     "subtotal": 65000,
     "total_descuentos": 0,
     "total_final": 65000,
@@ -17069,7 +17078,7 @@
     "total_alca": 34450,
     "id": 733,
     "created_at": "2026-12-23T20:54:31.264Z",
-    "updated_at": "2026-12-23T20:54:31.264Z"
+    "updated_at": "2026-12-23T21:33:33.574Z"
   },
   {
     "fecha": "2026-12-23",
