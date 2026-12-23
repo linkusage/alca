@@ -17030,21 +17030,21 @@
     "pagos": [
       {
         "metodo_pago_id": 1,
-        "monto": 165000,
+        "monto": 195000,
         "recargo": 0
       }
     ],
     "total_recargos": 0,
-    "total_cobrado": 165000,
+    "total_cobrado": 195000,
     "propinas": [],
     "total_propinas": 0,
-    "subtotal": 165000,
+    "subtotal": 195000,
     "total_descuentos": 0,
-    "total_final": 165000,
-    "total_comisiones": 77550,
-    "total_alca": 87450,
+    "total_final": 195000,
+    "total_comisiones": 91650,
+    "total_alca": 103350,
     "id": 732,
     "created_at": "2026-12-23T16:23:45.772Z",
-    "updated_at": "2026-12-23T16:23:45.772Z"
+    "updated_at": "2026-12-23T20:52:27.924Z"
   }
 ]
