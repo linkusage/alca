@@ -30723,7 +30723,7 @@
     "observaciones": "",
     "pagos": [
       {
-        "metodo_pago_id": 2,
+        "metodo_pago_id": 1,
         "monto": 170000,
         "recargo": 0
       }
@@ -30739,7 +30739,7 @@
     "total_alca": 85900,
     "id": 1279,
     "created_at": "2026-12-29T21:49:22.852Z",
-    "updated_at": "2026-12-29T21:49:22.852Z"
+    "updated_at": "2026-12-29T23:30:48.528Z"
   },
   {
     "fecha": "2026-12-29",
