@@ -30668,5 +30668,29 @@
     "id": 1276,
     "created_at": "2026-12-29T20:31:52.679Z",
     "updated_at": "2026-12-29T20:31:52.679Z"
+  },
+  {
+    "fecha": "2026-12-29",
+    "cliente_id": 59,
+    "observaciones": "",
+    "pagos": [
+      {
+        "metodo_pago_id": 2,
+        "monto": 40000,
+        "recargo": 0
+      }
+    ],
+    "total_recargos": 0,
+    "total_cobrado": 40000,
+    "propinas": [],
+    "total_propinas": 0,
+    "subtotal": 40000,
+    "total_descuentos": 0,
+    "total_final": 40000,
+    "total_comisiones": 18800,
+    "total_alca": 21200,
+    "id": 1277,
+    "created_at": "2026-12-29T20:43:21.549Z",
+    "updated_at": "2026-12-29T20:43:21.549Z"
   }
 ]
