@@ -1504,16 +1504,6 @@
     "updated_at": "2026-12-30T04:05:15.807Z"
   },
   {
-    "fecha": "2026-02-02",
-    "categoria_id": 9,
-    "valor": 51600,
-    "notas": "IMPRESIONES CAMARA DE COMERCIO · Transferencia",
-    "origen": "historico",
-    "id": 197,
-    "created_at": "2026-12-30T04:05:15.807Z",
-    "updated_at": "2026-12-30T04:05:15.807Z"
-  },
-  {
     "fecha": "2026-03-01",
     "categoria_id": 1,
     "valor": 6004100,
