@@ -1674,16 +1674,6 @@
     "updated_at": "2026-12-30T04:05:15.807Z"
   },
   {
-    "fecha": "2026-03-19",
-    "categoria_id": 7,
-    "valor": 54300,
-    "notas": "PAPEL HIGIENICO - BOLSAS - VINO -TRAPEADORA · Efectivo",
-    "origen": "historico",
-    "id": 240,
-    "created_at": "2026-12-30T04:05:15.807Z",
-    "updated_at": "2026-12-30T04:05:15.807Z"
-  },
-  {
     "fecha": "2026-03-27",
     "categoria_id": 9,
     "valor": 60000,
