@@ -1494,16 +1494,6 @@
     "updated_at": "2026-12-26T17:59:17.565Z"
   },
   {
-    "fecha": "2026-05-01",
-    "categoria_id": 1,
-    "valor": 6304100,
-    "notas": "Arriendo mayo · SE PAGO CON DINERO DE ABRIL",
-    "origen": "historico",
-    "id": 277,
-    "created_at": "2026-12-30T04:05:15.807Z",
-    "updated_at": "2026-12-30T04:05:15.807Z"
-  },
-  {
     "fecha": "2026-01-30",
     "categoria_id": 8,
     "valor": 324475,
