@@ -1492,5 +1492,1455 @@
     "id": 166,
     "created_at": "2026-12-26T17:59:17.565Z",
     "updated_at": "2026-12-26T17:59:17.565Z"
+  },
+  {
+    "fecha": "2026-01-01",
+    "categoria_id": 1,
+    "valor": 6004100,
+    "notas": "Arriendo enero · SE PAGO CON DINERO DE DIC · SE COMPLETO CON VENTA DE COSITAS",
+    "origen": "historico",
+    "id": 167,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-01-03",
+    "categoria_id": 6,
+    "valor": 10600,
+    "notas": "PINZA PESTAÑAS · Efectivo",
+    "origen": "historico",
+    "id": 168,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-01-06",
+    "categoria_id": 7,
+    "valor": 163000,
+    "notas": "CAFÉ · Transferencia",
+    "origen": "historico",
+    "id": 169,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-01-07",
+    "categoria_id": 9,
+    "valor": 12000,
+    "notas": "PASAJE MANICURISTA YA QUE SOLO FUE 1 CITA Y 1 GARANTIA · Efectivo",
+    "origen": "historico",
+    "id": 170,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-01-07",
+    "categoria_id": 5,
+    "valor": 40000,
+    "notas": "BOLSAS DE BIOSEGURIDAD · Efectivo",
+    "origen": "historico",
+    "id": 171,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-01-07",
+    "categoria_id": 5,
+    "valor": 99000,
+    "notas": "BASE RUBBER - BASE - ESMALTES BLANCO Y NEGRO · Efectivo",
+    "origen": "historico",
+    "id": 172,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-01-07",
+    "categoria_id": 7,
+    "valor": 66500,
+    "notas": "MASMELOS - VINO - AMBIENTADOR - BOLSAS · Transferencia",
+    "origen": "historico",
+    "id": 173,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-01-08",
+    "categoria_id": 8,
+    "valor": 475000,
+    "notas": "PUBLICIDAD VENTANAS · Gasto adicional pagado por CAMI",
+    "origen": "historico",
+    "id": 174,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-01-08",
+    "categoria_id": 8,
+    "valor": 475000,
+    "notas": "PUBLICIDAD VENTANAS · Gasto adicional pagado por DANI",
+    "origen": "historico",
+    "id": 175,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-01-09",
+    "categoria_id": 9,
+    "valor": 50000,
+    "notas": "ORGANIZADA BAÑO ( RESANAR, PINTAR) · Gasto adicional pagado por DANI",
+    "origen": "historico",
+    "id": 176,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-01-10",
+    "categoria_id": 9,
+    "valor": 11750,
+    "notas": "SERVICIO DE FIDELIZACION PIES EN TRADICIONAL CAROLINA · Transferencia",
+    "origen": "historico",
+    "id": 177,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-01-11",
+    "categoria_id": 8,
+    "valor": 44900,
+    "notas": "PUBLICIDAD ALEJANDRA RETOQUE ACRILICO (SINDY) · SINDY · Efectivo",
+    "origen": "historico",
+    "id": 178,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-01-13",
+    "categoria_id": 8,
+    "valor": 49250,
+    "notas": "MANOS Y PIES EN SEMI PARA PUBLICIDAD (CLARA) · SINDY · Transferencia",
+    "origen": "historico",
+    "id": 179,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-01-14",
+    "categoria_id": 8,
+    "valor": 137500,
+    "notas": "MICRO LABIOS (PUBLICIDAD SALOME) · JOHANA · Transferencia",
+    "origen": "historico",
+    "id": 180,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-01-14",
+    "categoria_id": 8,
+    "valor": 44650,
+    "notas": "MONTAJE PRESS (SALOME) · SINDY · Transferencia",
+    "origen": "historico",
+    "id": 181,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-01-14",
+    "categoria_id": 8,
+    "valor": 25850,
+    "notas": "MANOS TRADICINALES Y LIMPIEZA PIES ( PUBLICIDAD DANIEL) · ANGELLY · Transferencia",
+    "origen": "historico",
+    "id": 182,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-01-14",
+    "categoria_id": 9,
+    "valor": 36000,
+    "notas": "COPIAS Y EXTENSIONES · Transferencia",
+    "origen": "historico",
+    "id": 183,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-01-15",
+    "categoria_id": 2,
+    "valor": 40000,
+    "notas": "RECOGIDA RESIDUOS BIOLOGICOS · Transferencia",
+    "origen": "historico",
+    "id": 184,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-01-16",
+    "categoria_id": 7,
+    "valor": 19300,
+    "notas": "AMBIENTADOR PALITOS · Efectivo",
+    "origen": "historico",
+    "id": 185,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-01-16",
+    "categoria_id": 5,
+    "valor": 109000,
+    "notas": "3 CAJAS DE TAPABOCAS Y GUANTES · Transferencia",
+    "origen": "historico",
+    "id": 186,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-01-17",
+    "categoria_id": 5,
+    "valor": 171000,
+    "notas": "PAQUETE DE LIMAS - BASE - TOP - BASE RUBBER · Efectivo",
+    "origen": "historico",
+    "id": 187,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-01-23",
+    "categoria_id": 5,
+    "valor": 60900,
+    "notas": "GLUTA - MORTEROS - CUCHILLAS - LIMA PIES - APLICADORES EFECTOS · Transferencia",
+    "origen": "historico",
+    "id": 188,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-01-23",
+    "categoria_id": 7,
+    "valor": 31000,
+    "notas": "LIMPIA PELOS - VINO - PETALOS · Efectivo",
+    "origen": "historico",
+    "id": 189,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-01-23",
+    "categoria_id": 8,
+    "valor": 22325,
+    "notas": "PEDI SPA · JOHANA · Transferencia",
+    "origen": "historico",
+    "id": 190,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-01-24",
+    "categoria_id": 2,
+    "valor": 129577,
+    "notas": "CLARO · Transferencia",
+    "origen": "historico",
+    "id": 191,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-01-26",
+    "categoria_id": 2,
+    "valor": 866132,
+    "notas": "EPM · Transferencia",
+    "origen": "historico",
+    "id": 192,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-01-29",
+    "categoria_id": 9,
+    "valor": 550000,
+    "notas": "DIVISION ESTANTE · Transferencia",
+    "origen": "historico",
+    "id": 193,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-01-30",
+    "categoria_id": 7,
+    "valor": 23000,
+    "notas": "VINO · Efectivo",
+    "origen": "historico",
+    "id": 194,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-01-31",
+    "categoria_id": 5,
+    "valor": 58000,
+    "notas": "ESMALTE SEMI - BRILLO TRADICIONAL - EFECTO PERLADO · Efectivo",
+    "origen": "historico",
+    "id": 195,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-02-01",
+    "categoria_id": 1,
+    "valor": 6004100,
+    "notas": "Arriendo febrero · SE PAGO CON DINERO DE ENERO · SE COMPLETO CON DINERO DE PERFUMES",
+    "origen": "historico",
+    "id": 196,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-02-02",
+    "categoria_id": 9,
+    "valor": 51600,
+    "notas": "IMPRESIONES CAMARA DE COMERCIO · Transferencia",
+    "origen": "historico",
+    "id": 197,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-02-03",
+    "categoria_id": 5,
+    "valor": 100500,
+    "notas": "COFRES - ORGANIZADOR - TOALLAS . PROTECTORES · Transferencia",
+    "origen": "historico",
+    "id": 198,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-02-06",
+    "categoria_id": 7,
+    "valor": 45050,
+    "notas": "2 VINOS · Transferencia",
+    "origen": "historico",
+    "id": 199,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-02-07",
+    "categoria_id": 6,
+    "valor": 8000,
+    "notas": "PAÑITOS · Efectivo",
+    "origen": "historico",
+    "id": 200,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-02-09",
+    "categoria_id": 7,
+    "valor": 72000,
+    "notas": "FLOR Y DESTAQUEADOR · Transferencia",
+    "origen": "historico",
+    "id": 201,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-02-09",
+    "categoria_id": 6,
+    "valor": 70000,
+    "notas": "HENNA · Transferencia",
+    "origen": "historico",
+    "id": 202,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-02-09",
+    "categoria_id": 9,
+    "valor": 12000,
+    "notas": "DOMICILIO HENNA · Efectivo",
+    "origen": "historico",
+    "id": 203,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-02-10",
+    "categoria_id": 7,
+    "valor": 23000,
+    "notas": "BLANQUEADOR Y MASMELOS · Efectivo",
+    "origen": "historico",
+    "id": 204,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-02-11",
+    "categoria_id": 11,
+    "valor": 28200,
+    "notas": "SERVICIO POR FIDELIZACION · ANGELLY · Transferencia",
+    "origen": "historico",
+    "id": 205,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-02-12",
+    "categoria_id": 8,
+    "valor": 150000,
+    "notas": "BONOS · Transferencia",
+    "origen": "historico",
+    "id": 206,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-02-12",
+    "categoria_id": 8,
+    "valor": 19975,
+    "notas": "RETOQUE UÑAS PRESS SALOMÉ · Transferencia",
+    "origen": "historico",
+    "id": 207,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-02-13",
+    "categoria_id": 8,
+    "valor": 100000,
+    "notas": "PAUTA · Transferencia",
+    "origen": "historico",
+    "id": 208,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-02-13",
+    "categoria_id": 7,
+    "valor": 34900,
+    "notas": "VINO - PAPEL HIGIENICO · Efectivo",
+    "origen": "historico",
+    "id": 209,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-02-14",
+    "categoria_id": 5,
+    "valor": 36000,
+    "notas": "UÑAS PRESS + SEPARADORES · Efectivo",
+    "origen": "historico",
+    "id": 210,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-02-14",
+    "categoria_id": 5,
+    "valor": 168700,
+    "notas": "rollo waypal · Transferencia",
+    "origen": "historico",
+    "id": 211,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-02-14",
+    "categoria_id": 5,
+    "valor": 35000,
+    "notas": "toallitas negras · Transferencia",
+    "origen": "historico",
+    "id": 212,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-02-14",
+    "categoria_id": 8,
+    "valor": 27025,
+    "notas": "PUBLICIDAD CLARA (ANGELLY) · Transferencia",
+    "origen": "historico",
+    "id": 213,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-02-16",
+    "categoria_id": 8,
+    "valor": 230000,
+    "notas": "VOLANTES PARA RUNNER EDITION · Efectivo",
+    "origen": "historico",
+    "id": 214,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-02-17",
+    "categoria_id": 5,
+    "valor": 149000,
+    "notas": "1 BASE, 1 TOP COAT, 2 ESMALTES MILK, 1 BASE RUBER, 1 REMOVEDOR · Efectivo",
+    "origen": "historico",
+    "id": 215,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-02-20",
+    "categoria_id": 5,
+    "valor": 70000,
+    "notas": "JELLY SPA, BOMBAS EFERVECENTES, ESMALTE CV · Transferencia",
+    "origen": "historico",
+    "id": 216,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-02-21",
+    "categoria_id": 10,
+    "valor": 48000,
+    "notas": "FRESHA · Transferencia",
+    "origen": "historico",
+    "id": 217,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-02-24",
+    "categoria_id": 5,
+    "valor": 129000,
+    "notas": "3 ESMALTES SEMI - GILLOTINA - ACCESORIOS - REMOVEDOR MAGICO · Transferencia",
+    "origen": "historico",
+    "id": 218,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-02-27",
+    "categoria_id": 2,
+    "valor": 132635,
+    "notas": "CLARO · Transferencia",
+    "origen": "historico",
+    "id": 219,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-02-27",
+    "categoria_id": 2,
+    "valor": 953973,
+    "notas": "EPM · Transferencia",
+    "origen": "historico",
+    "id": 220,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-03-01",
+    "categoria_id": 1,
+    "valor": 6004100,
+    "notas": "Arriendo marzo · SE PAGO CON DINERO DE FEB · SE COMPLETO CON DINERO DE PERFUMES",
+    "origen": "historico",
+    "id": 221,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-03-02",
+    "categoria_id": 8,
+    "valor": 24675,
+    "notas": "PUBLICIDAD ANDREA LIFTING · JOHANA · Transferencia",
+    "origen": "historico",
+    "id": 222,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-03-03",
+    "categoria_id": 8,
+    "valor": 100000,
+    "notas": "PAUTA · Transferencia",
+    "origen": "historico",
+    "id": 223,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-03-03",
+    "categoria_id": 8,
+    "valor": 37600,
+    "notas": "SERVICIO A SALOME BANOY (MANOS) · ANGELLY · Transferencia",
+    "origen": "historico",
+    "id": 224,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-03-03",
+    "categoria_id": 5,
+    "valor": 109000,
+    "notas": "CEPILLOS - FORROS LAMPARAS - SEPARADORES - ORGANIZADOR MESA BAÑO · Efectivo",
+    "origen": "historico",
+    "id": 225,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-03-05",
+    "categoria_id": 9,
+    "valor": 90000,
+    "notas": "PEINADO HIJA FINANCIERO · Transferencia",
+    "origen": "historico",
+    "id": 226,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-03-05",
+    "categoria_id": 9,
+    "valor": 114500,
+    "notas": "MAKEUP ESPOSA FINANCIERO · ANGELLY · Transferencia",
+    "origen": "historico",
+    "id": 227,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-03-06",
+    "categoria_id": 5,
+    "valor": 28000,
+    "notas": "ESMALTE OJO DE GATO · Transferencia",
+    "origen": "historico",
+    "id": 228,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-03-06",
+    "categoria_id": 7,
+    "valor": 50000,
+    "notas": "2 VINOS · Transferencia",
+    "origen": "historico",
+    "id": 229,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-03-07",
+    "categoria_id": 9,
+    "valor": 157080,
+    "notas": "GALLETAS Y PARMESANITOS · Transferencia",
+    "origen": "historico",
+    "id": 230,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-03-07",
+    "categoria_id": 9,
+    "valor": 24000,
+    "notas": "FLORES DIA DE LA MUJER · Efectivo",
+    "origen": "historico",
+    "id": 231,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-03-07",
+    "categoria_id": 8,
+    "valor": 14100,
+    "notas": "PIES SEMI SALOME (JOHANA) · Transferencia",
+    "origen": "historico",
+    "id": 232,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-03-09",
+    "categoria_id": 5,
+    "valor": 34700,
+    "notas": "ALCOHOL · Efectivo",
+    "origen": "historico",
+    "id": 233,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-03-10",
+    "categoria_id": 5,
+    "valor": 59000,
+    "notas": "REMOVEDOR DE ESMALTE Y CUTICULA · Efectivo",
+    "origen": "historico",
+    "id": 234,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-03-12",
+    "categoria_id": 7,
+    "valor": 48945,
+    "notas": "TOALLAS BANO · Transferencia",
+    "origen": "historico",
+    "id": 235,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-03-13",
+    "categoria_id": 8,
+    "valor": 100000,
+    "notas": "PAUTA · Transferencia",
+    "origen": "historico",
+    "id": 236,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-03-13",
+    "categoria_id": 9,
+    "valor": 100000,
+    "notas": "HERVIDOR AGUA · Efectivo",
+    "origen": "historico",
+    "id": 237,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-03-13",
+    "categoria_id": 9,
+    "valor": 4500,
+    "notas": "TINTO CLIENTE (PORQUE NO TENIA DONDE CALENTAR AGUA) · Efectivo",
+    "origen": "historico",
+    "id": 238,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-03-18",
+    "categoria_id": 2,
+    "valor": 132635,
+    "notas": "CLARO · Transferencia",
+    "origen": "historico",
+    "id": 239,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-03-19",
+    "categoria_id": 7,
+    "valor": 54300,
+    "notas": "PAPEL HIGIENICO - BOLSAS - VINO -TRAPEADORA · Efectivo",
+    "origen": "historico",
+    "id": 240,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-03-20",
+    "categoria_id": 5,
+    "valor": 153000,
+    "notas": "BASES - TOP COAT - BOLSAS DE ESTERILIZACION · Transferencia",
+    "origen": "historico",
+    "id": 241,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-03-24",
+    "categoria_id": 2,
+    "valor": 856234,
+    "notas": "EPM · Transferencia",
+    "origen": "historico",
+    "id": 242,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-03-27",
+    "categoria_id": 7,
+    "valor": 40000,
+    "notas": "VINO X2 · Efectivo",
+    "origen": "historico",
+    "id": 243,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-03-27",
+    "categoria_id": 9,
+    "valor": 6110,
+    "notas": "RESTANTE DEL SERVICIO QUE HIZO · YAQUELINE · Transferencia",
+    "origen": "historico",
+    "id": 244,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-03-27",
+    "categoria_id": 9,
+    "valor": 60000,
+    "notas": "ARREGLO DE LAMPARAS · Transferencia",
+    "origen": "historico",
+    "id": 245,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-03-31",
+    "categoria_id": 5,
+    "valor": 69000,
+    "notas": "CAJA GUANTES X3 · Transferencia",
+    "origen": "historico",
+    "id": 246,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-04-01",
+    "categoria_id": 8,
+    "valor": 37600,
+    "notas": "SERVICIO MANOS SALOME (YAQUELINE) · Transferencia",
+    "origen": "historico",
+    "id": 247,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-04-01",
+    "categoria_id": 8,
+    "valor": 28200,
+    "notas": "SERVICIO PIES SALOME (DIANA) · Efectivo",
+    "origen": "historico",
+    "id": 248,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-04-01",
+    "categoria_id": 5,
+    "valor": 81300,
+    "notas": "SEPARADORES Y EXFOLIANTES · Transferencia",
+    "origen": "historico",
+    "id": 249,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-04-01",
+    "categoria_id": 10,
+    "valor": 64800,
+    "notas": "FRESHA · Transferencia",
+    "origen": "historico",
+    "id": 250,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-04-01",
+    "categoria_id": 1,
+    "valor": 6304100,
+    "notas": "Arriendo abril · SE PAGO CON DINERO DE MARZO · SE COMPLETO CON PERFUMES, COSITAS, DOMI",
+    "origen": "historico",
+    "id": 251,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-04-06",
+    "categoria_id": 5,
+    "valor": 33500,
+    "notas": "LAMPARA PRESS · Efectivo",
+    "origen": "historico",
+    "id": 252,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-04-07",
+    "categoria_id": 5,
+    "valor": 272000,
+    "notas": "BASES - TOPS - ESMALTES - POLY - DIJES - CORTACUTICULAS X2 · Transferencia",
+    "origen": "historico",
+    "id": 253,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-04-07",
+    "categoria_id": 7,
+    "valor": 30500,
+    "notas": "AROMATIZANTES BANO · Efectivo",
+    "origen": "historico",
+    "id": 254,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-04-07",
+    "categoria_id": 8,
+    "valor": 27000,
+    "notas": "SERVICIO SET SEMI A MARIANA (ANGELLY) · Transferencia",
+    "origen": "historico",
+    "id": 255,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-04-07",
+    "categoria_id": 8,
+    "valor": 14100,
+    "notas": "SERVICIO DISENO CEJAS A MARIANA (JOHA) · Transferencia",
+    "origen": "historico",
+    "id": 256,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-04-10",
+    "categoria_id": 6,
+    "valor": 56500,
+    "notas": "PESTAÑAS FIBRA TECNOLOGICA - CINTA - PALITOS HENNA · Transferencia",
+    "origen": "historico",
+    "id": 257,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-04-11",
+    "categoria_id": 9,
+    "valor": 12000,
+    "notas": "QUE SE LE SUMA AL PAGO DE YAQUE POR DESCUENTO EN UN SERVICIO · Transferencia",
+    "origen": "historico",
+    "id": 258,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-04-14",
+    "categoria_id": 5,
+    "valor": 55500,
+    "notas": "3 CABLES LAMPARAS · Efectivo",
+    "origen": "historico",
+    "id": 259,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-04-14",
+    "categoria_id": 9,
+    "valor": 70000,
+    "notas": "ARREGLO SE CAJÓN Y MUEBLE · Efectivo",
+    "origen": "historico",
+    "id": 260,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-04-17",
+    "categoria_id": 5,
+    "valor": 24000,
+    "notas": "EXTENSIONES · Efectivo",
+    "origen": "historico",
+    "id": 261,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-04-17",
+    "categoria_id": 7,
+    "valor": 41900,
+    "notas": "VINO · Transferencia",
+    "origen": "historico",
+    "id": 262,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-04-17",
+    "categoria_id": 8,
+    "valor": 50000,
+    "notas": "PAUTA · Transferencia",
+    "origen": "historico",
+    "id": 263,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-04-18",
+    "categoria_id": 7,
+    "valor": 20000,
+    "notas": "GALLETAS · Efectivo",
+    "origen": "historico",
+    "id": 264,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-04-18",
+    "categoria_id": 11,
+    "valor": 18800,
+    "notas": "SERVICIO DE FIDELIZACION (DIANA) · Transferencia",
+    "origen": "historico",
+    "id": 265,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-04-20",
+    "categoria_id": 5,
+    "valor": 120050,
+    "notas": "ESMALTES TRADICIONALES - CREMA DE MANOS - SPONGY · Efectivo",
+    "origen": "historico",
+    "id": 266,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-04-21",
+    "categoria_id": 2,
+    "valor": 33000,
+    "notas": "PLAN CELULAR · Transferencia",
+    "origen": "historico",
+    "id": 267,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-04-21",
+    "categoria_id": 2,
+    "valor": 132635,
+    "notas": "CLARO · Transferencia",
+    "origen": "historico",
+    "id": 268,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-04-21",
+    "categoria_id": 2,
+    "valor": 994036,
+    "notas": "EPM · Transferencia",
+    "origen": "historico",
+    "id": 269,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-04-22",
+    "categoria_id": 5,
+    "valor": 88000,
+    "notas": "2 BASE RUBER + POLY GEL ROSA · Efectivo",
+    "origen": "historico",
+    "id": 270,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-04-23",
+    "categoria_id": 8,
+    "valor": 28200,
+    "notas": "SERVICIO A SALOME BANOY PIES SEMI (DIANA) · Transferencia",
+    "origen": "historico",
+    "id": 271,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-04-23",
+    "categoria_id": 8,
+    "valor": 18800,
+    "notas": "SERVICIO A SALOME BANOY DIPPING (ANGELLY) · Transferencia",
+    "origen": "historico",
+    "id": 272,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-04-27",
+    "categoria_id": 9,
+    "valor": 425187,
+    "notas": "MANTENIMIENTO DE AIRE · Transferencia",
+    "origen": "historico",
+    "id": 273,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-04-30",
+    "categoria_id": 8,
+    "valor": 77550,
+    "notas": "MONTAJE PRESS Y PEDI SEMI (CLIENTA YANCY) · DANIELA · Transferencia",
+    "origen": "historico",
+    "id": 274,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-04-30",
+    "categoria_id": 8,
+    "valor": 27025,
+    "notas": "SET SEMI (CLIENTA MARIANA) · ANGELLY · Transferencia",
+    "origen": "historico",
+    "id": 275,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-01",
+    "categoria_id": 10,
+    "valor": 64800,
+    "notas": "FRESHA · Transferencia",
+    "origen": "historico",
+    "id": 276,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-01",
+    "categoria_id": 1,
+    "valor": 6304100,
+    "notas": "Arriendo mayo · SE PAGO CON DINERO DE ABRIL",
+    "origen": "historico",
+    "id": 277,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-06",
+    "categoria_id": 5,
+    "valor": 18000,
+    "notas": "EFECTO DORADO ESPEJO · Transferencia",
+    "origen": "historico",
+    "id": 278,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-08",
+    "categoria_id": 7,
+    "valor": 50000,
+    "notas": "VINO X 2 · Transferencia",
+    "origen": "historico",
+    "id": 279,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-09",
+    "categoria_id": 7,
+    "valor": 30000,
+    "notas": "ASEO · Efectivo",
+    "origen": "historico",
+    "id": 280,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-09",
+    "categoria_id": 5,
+    "valor": 105000,
+    "notas": "CAJA TAPABOCAS X3 / CAJA GUANTES X3 · Efectivo",
+    "origen": "historico",
+    "id": 281,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-14",
+    "categoria_id": 5,
+    "valor": 188000,
+    "notas": "TO COAT X 3 - BASE X2 - 2 MAGICOS - CAJA PRESS - EFECTO · Efectivo",
+    "origen": "historico",
+    "id": 282,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-14",
+    "categoria_id": 8,
+    "valor": 32900,
+    "notas": "SERVICIO A SALOME BANOY (ANGELLY) · Transferencia",
+    "origen": "historico",
+    "id": 283,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-14",
+    "categoria_id": 5,
+    "valor": 33800,
+    "notas": "SEPARADORES Y BOLSAS LAVA PIES · Efectivo",
+    "origen": "historico",
+    "id": 284,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-14",
+    "categoria_id": 8,
+    "valor": 68150,
+    "notas": "SERVICIO SALOMÉ (ANGY) · Efectivo",
+    "origen": "historico",
+    "id": 285,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-14",
+    "categoria_id": 9,
+    "valor": 12000,
+    "notas": "TRANSPORTE LLAVES NUEVO LOCAL · Efectivo",
+    "origen": "historico",
+    "id": 286,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-15",
+    "categoria_id": 7,
+    "valor": 20600,
+    "notas": "LIMPIDO Y FAB · Efectivo",
+    "origen": "historico",
+    "id": 287,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-15",
+    "categoria_id": 5,
+    "valor": 13000,
+    "notas": "PANITOS Y TARRITOS ALCOHOL · Efectivo",
+    "origen": "historico",
+    "id": 288,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-16",
+    "categoria_id": 9,
+    "valor": 12000,
+    "notas": "COPIA DE LLAVES NUEVO LOCAL · Efectivo",
+    "origen": "historico",
+    "id": 289,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-16",
+    "categoria_id": 8,
+    "valor": 47000,
+    "notas": "MONTAJE PESTAÑAS MEGA VOLUMEN ( PUBLICIDAD YANCI) · Transferencia",
+    "origen": "historico",
+    "id": 290,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-21",
+    "categoria_id": 9,
+    "valor": 10000,
+    "notas": "BASURA TABLAS · Efectivo",
+    "origen": "historico",
+    "id": 291,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-22",
+    "categoria_id": 6,
+    "valor": 301000,
+    "notas": "KIT LAMINADO - HENNA - DEZHMA - PIEDRA JADE · Efectivo",
+    "origen": "historico",
+    "id": 292,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-22",
+    "categoria_id": 7,
+    "valor": 21000,
+    "notas": "VINO · Efectivo",
+    "origen": "historico",
+    "id": 293,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-22",
+    "categoria_id": 11,
+    "valor": 15275,
+    "notas": "SERVICIO SEMI MANOS A LAURA RODAS (ANGELLY) · Transferencia",
+    "origen": "historico",
+    "id": 294,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-23",
+    "categoria_id": 9,
+    "valor": 11200,
+    "notas": "IMPRESION DE CONTRATO NUEVO LOCAL · Efectivo",
+    "origen": "historico",
+    "id": 295,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-23",
+    "categoria_id": 9,
+    "valor": 20750,
+    "notas": "AUTENTICACION DE CONTRATO · Efectivo",
+    "origen": "historico",
+    "id": 296,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-24",
+    "categoria_id": 2,
+    "valor": 132635,
+    "notas": "CLARO · Transferencia",
+    "origen": "historico",
+    "id": 297,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-24",
+    "categoria_id": 2,
+    "valor": 978973,
+    "notas": "EPM · Transferencia",
+    "origen": "historico",
+    "id": 298,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-26",
+    "categoria_id": 9,
+    "valor": 480000,
+    "notas": "MUDANZA · Transferencia",
+    "origen": "historico",
+    "id": 299,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-26",
+    "categoria_id": 9,
+    "valor": 100000,
+    "notas": "MUDANZA · Efectivo",
+    "origen": "historico",
+    "id": 300,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-26",
+    "categoria_id": 9,
+    "valor": 400000,
+    "notas": "CARPINTERÍA · Transferencia",
+    "origen": "historico",
+    "id": 301,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-26",
+    "categoria_id": 9,
+    "valor": 50000,
+    "notas": "CARPINTERÍA · Efectivo",
+    "origen": "historico",
+    "id": 302,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-26",
+    "categoria_id": 9,
+    "valor": 60000,
+    "notas": "BAJADA CORTINAS · Transferencia",
+    "origen": "historico",
+    "id": 303,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-27",
+    "categoria_id": 9,
+    "valor": 81000,
+    "notas": "CARPINTERÍA · Transferencia",
+    "origen": "historico",
+    "id": 304,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-28",
+    "categoria_id": 9,
+    "valor": 10000,
+    "notas": "TRANSPORTE PARA LLEVAR COSAS · Efectivo",
+    "origen": "historico",
+    "id": 305,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-29",
+    "categoria_id": 7,
+    "valor": 67000,
+    "notas": "VINO AGUA Y AROMATIZANTES · Efectivo",
+    "origen": "historico",
+    "id": 306,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-29",
+    "categoria_id": 8,
+    "valor": 15275,
+    "notas": "SERVICIO MANOS SEMI MARIANA (ANGELLY) · Transferencia",
+    "origen": "historico",
+    "id": 307,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-29",
+    "categoria_id": 9,
+    "valor": 260000,
+    "notas": "ESPEJO · Efectivo",
+    "origen": "historico",
+    "id": 308,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-30",
+    "categoria_id": 9,
+    "valor": 70000,
+    "notas": "BOMBILLO RECEPCIÓN · Efectivo",
+    "origen": "historico",
+    "id": 309,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-31",
+    "categoria_id": 9,
+    "valor": 12000,
+    "notas": "DOMI DE PRODUCTOS PARA SERVICIO DE LIFTING · Efectivo",
+    "origen": "historico",
+    "id": 310,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
+  },
+  {
+    "fecha": "2026-05-31",
+    "categoria_id": 9,
+    "valor": 60000,
+    "notas": "PLÁSTICO Y CAJAS · Efectivo",
+    "origen": "historico",
+    "id": 311,
+    "created_at": "2026-12-30T04:05:15.807Z",
+    "updated_at": "2026-12-30T04:05:15.807Z"
   }
 ]
