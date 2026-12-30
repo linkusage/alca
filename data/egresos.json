@@ -1554,16 +1554,6 @@
     "updated_at": "2026-12-30T04:05:15.807Z"
   },
   {
-    "fecha": "2026-02-09",
-    "categoria_id": 6,
-    "valor": 70000,
-    "notas": "HENNA · Transferencia",
-    "origen": "historico",
-    "id": 202,
-    "created_at": "2026-12-30T04:05:15.807Z",
-    "updated_at": "2026-12-30T04:05:15.807Z"
-  },
-  {
     "fecha": "2026-03-01",
     "categoria_id": 1,
     "valor": 6004100,
