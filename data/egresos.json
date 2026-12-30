@@ -1594,16 +1594,6 @@
     "updated_at": "2026-12-30T04:05:15.807Z"
   },
   {
-    "fecha": "2026-05-14",
-    "categoria_id": 9,
-    "valor": 12000,
-    "notas": "TRANSPORTE LLAVES NUEVO LOCAL · Efectivo",
-    "origen": "historico",
-    "id": 286,
-    "created_at": "2026-12-30T04:05:15.807Z",
-    "updated_at": "2026-12-30T04:05:15.807Z"
-  },
-  {
     "fecha": "2026-01-30",
     "categoria_id": 8,
     "valor": 324475,
