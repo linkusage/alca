@@ -1646,16 +1646,6 @@
   {
     "fecha": "2026-02-14",
     "categoria_id": 5,
-    "valor": 168700,
-    "notas": "rollo waypal · Transferencia",
-    "origen": "historico",
-    "id": 211,
-    "created_at": "2026-12-30T04:05:15.807Z",
-    "updated_at": "2026-12-30T04:05:15.807Z"
-  },
-  {
-    "fecha": "2026-02-14",
-    "categoria_id": 5,
     "valor": 35000,
     "notas": "toallitas negras · Transferencia",
     "origen": "historico",
