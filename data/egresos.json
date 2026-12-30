@@ -1654,16 +1654,6 @@
     "updated_at": "2026-12-30T04:05:15.807Z"
   },
   {
-    "fecha": "2026-04-17",
-    "categoria_id": 8,
-    "valor": 50000,
-    "notas": "PAUTA · Transferencia",
-    "origen": "historico",
-    "id": 263,
-    "created_at": "2026-12-30T04:05:15.807Z",
-    "updated_at": "2026-12-30T04:05:15.807Z"
-  },
-  {
     "fecha": "2026-05-01",
     "categoria_id": 10,
     "valor": 64800,
