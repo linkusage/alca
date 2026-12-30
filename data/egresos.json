@@ -1505,16 +1505,6 @@
   },
   {
     "fecha": "2026-01-07",
-    "categoria_id": 9,
-    "valor": 12000,
-    "notas": "PASAJE MANICURISTA YA QUE SOLO FUE 1 CITA Y 1 GARANTIA · Efectivo",
-    "origen": "historico",
-    "id": 170,
-    "created_at": "2026-12-30T04:05:15.807Z",
-    "updated_at": "2026-12-30T04:05:15.807Z"
-  },
-  {
-    "fecha": "2026-01-07",
     "categoria_id": 5,
     "valor": 40000,
     "notas": "BOLSAS DE BIOSEGURIDAD · Efectivo",
