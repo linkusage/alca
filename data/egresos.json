@@ -1514,16 +1514,6 @@
     "updated_at": "2026-12-30T04:05:15.807Z"
   },
   {
-    "fecha": "2026-02-03",
-    "categoria_id": 5,
-    "valor": 100500,
-    "notas": "COFRES - ORGANIZADOR - TOALLAS . PROTECTORES · Transferencia",
-    "origen": "historico",
-    "id": 198,
-    "created_at": "2026-12-30T04:05:15.807Z",
-    "updated_at": "2026-12-30T04:05:15.807Z"
-  },
-  {
     "fecha": "2026-02-07",
     "categoria_id": 6,
     "valor": 8000,
