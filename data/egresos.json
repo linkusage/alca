@@ -1654,16 +1654,6 @@
     "updated_at": "2026-12-30T04:05:15.807Z"
   },
   {
-    "fecha": "2026-01-15",
-    "categoria_id": 2,
-    "valor": 40000,
-    "notas": "RECOGIDA RESIDUOS BIOLOGICOS · Transferencia",
-    "origen": "historico",
-    "id": 184,
-    "created_at": "2026-12-30T04:05:15.807Z",
-    "updated_at": "2026-12-30T04:05:15.807Z"
-  },
-  {
     "fecha": "2026-02-01",
     "categoria_id": 1,
     "valor": 6004100,
