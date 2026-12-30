@@ -1544,16 +1544,6 @@
     "updated_at": "2026-12-30T04:05:15.807Z"
   },
   {
-    "fecha": "2026-03-05",
-    "categoria_id": 9,
-    "valor": 90000,
-    "notas": "PEINADO HIJA FINANCIERO · Transferencia",
-    "origen": "historico",
-    "id": 226,
-    "created_at": "2026-12-30T04:05:15.807Z",
-    "updated_at": "2026-12-30T04:05:15.807Z"
-  },
-  {
     "fecha": "2026-03-13",
     "categoria_id": 9,
     "valor": 4500,
