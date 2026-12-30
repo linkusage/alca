@@ -1524,16 +1524,6 @@
     "updated_at": "2026-12-30T04:05:15.807Z"
   },
   {
-    "fecha": "2026-05-08",
-    "categoria_id": 7,
-    "valor": 50000,
-    "notas": "VINO X 2 · Transferencia",
-    "origen": "historico",
-    "id": 279,
-    "created_at": "2026-12-30T04:05:15.807Z",
-    "updated_at": "2026-12-30T04:05:15.807Z"
-  },
-  {
     "fecha": "2026-01-30",
     "categoria_id": 8,
     "valor": 324475,
