@@ -1764,16 +1764,6 @@
     "updated_at": "2026-12-30T04:05:15.807Z"
   },
   {
-    "fecha": "2026-05-26",
-    "categoria_id": 9,
-    "valor": 60000,
-    "notas": "BAJADA CORTINAS · Transferencia",
-    "origen": "historico",
-    "id": 303,
-    "created_at": "2026-12-30T04:05:15.807Z",
-    "updated_at": "2026-12-30T04:05:15.807Z"
-  },
-  {
     "fecha": "2026-01-30",
     "categoria_id": 8,
     "valor": 324475,
