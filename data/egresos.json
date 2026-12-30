@@ -1674,16 +1674,6 @@
     "updated_at": "2026-12-30T04:05:15.807Z"
   },
   {
-    "fecha": "2026-04-18",
-    "categoria_id": 11,
-    "valor": 18800,
-    "notas": "SERVICIO DE FIDELIZACION (DIANA) · Transferencia",
-    "origen": "historico",
-    "id": 265,
-    "created_at": "2026-12-30T04:05:15.807Z",
-    "updated_at": "2026-12-30T04:05:15.807Z"
-  },
-  {
     "fecha": "2026-05-01",
     "categoria_id": 10,
     "valor": 64800,
