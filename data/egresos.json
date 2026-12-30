@@ -1764,16 +1764,6 @@
     "updated_at": "2026-12-30T04:05:15.807Z"
   },
   {
-    "fecha": "2026-04-30",
-    "categoria_id": 8,
-    "valor": 77550,
-    "notas": "MONTAJE PRESS Y PEDI SEMI (CLIENTA YANCY) · DANIELA · Transferencia",
-    "origen": "historico",
-    "id": 274,
-    "created_at": "2026-12-30T04:05:15.807Z",
-    "updated_at": "2026-12-30T04:05:15.807Z"
-  },
-  {
     "fecha": "2026-05-01",
     "categoria_id": 10,
     "valor": 64800,
