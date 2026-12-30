@@ -1594,16 +1594,6 @@
     "updated_at": "2026-12-30T04:05:15.807Z"
   },
   {
-    "fecha": "2026-03-13",
-    "categoria_id": 9,
-    "valor": 4500,
-    "notas": "TINTO CLIENTE (PORQUE NO TENIA DONDE CALENTAR AGUA) · Efectivo",
-    "origen": "historico",
-    "id": 238,
-    "created_at": "2026-12-30T04:05:15.807Z",
-    "updated_at": "2026-12-30T04:05:15.807Z"
-  },
-  {
     "fecha": "2026-03-27",
     "categoria_id": 9,
     "valor": 60000,
