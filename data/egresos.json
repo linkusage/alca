@@ -1654,16 +1654,6 @@
     "updated_at": "2026-12-30T04:05:15.807Z"
   },
   {
-    "fecha": "2026-02-20",
-    "categoria_id": 5,
-    "valor": 70000,
-    "notas": "JELLY SPA, BOMBAS EFERVECENTES, ESMALTE CV · Transferencia",
-    "origen": "historico",
-    "id": 216,
-    "created_at": "2026-12-30T04:05:15.807Z",
-    "updated_at": "2026-12-30T04:05:15.807Z"
-  },
-  {
     "fecha": "2026-03-01",
     "categoria_id": 1,
     "valor": 6004100,
