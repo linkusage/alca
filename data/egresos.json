@@ -1746,10 +1746,10 @@
   {
     "fecha": "2026-05-26",
     "categoria_id": 9,
-    "valor": 50000,
-    "notas": "CARPINTERÍA · Efectivo",
+    "valor": 400000,
+    "notas": "CARPINTERÍA · Transferencia",
     "origen": "historico",
-    "id": 302,
+    "id": 301,
     "created_at": "2026-12-30T04:05:15.807Z",
     "updated_at": "2026-12-30T04:05:15.807Z"
   },
