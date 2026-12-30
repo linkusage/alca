@@ -1724,16 +1724,6 @@
     "updated_at": "2026-12-30T04:05:15.807Z"
   },
   {
-    "fecha": "2026-01-24",
-    "categoria_id": 2,
-    "valor": 129577,
-    "notas": "CLARO · Transferencia",
-    "origen": "historico",
-    "id": 191,
-    "created_at": "2026-12-30T04:05:15.807Z",
-    "updated_at": "2026-12-30T04:05:15.807Z"
-  },
-  {
     "fecha": "2026-01-29",
     "categoria_id": 9,
     "valor": 550000,
