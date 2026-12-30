@@ -1624,16 +1624,6 @@
     "updated_at": "2026-12-30T04:05:15.807Z"
   },
   {
-    "fecha": "2026-02-14",
-    "categoria_id": 5,
-    "valor": 36000,
-    "notas": "UÑAS PRESS + SEPARADORES · Efectivo",
-    "origen": "historico",
-    "id": 210,
-    "created_at": "2026-12-30T04:05:15.807Z",
-    "updated_at": "2026-12-30T04:05:15.807Z"
-  },
-  {
     "fecha": "2026-03-01",
     "categoria_id": 1,
     "valor": 6004100,
