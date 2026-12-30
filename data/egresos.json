@@ -1695,16 +1695,6 @@
   },
   {
     "fecha": "2026-01-23",
-    "categoria_id": 5,
-    "valor": 60900,
-    "notas": "GLUTA - MORTEROS - CUCHILLAS - LIMA PIES - APLICADORES EFECTOS · Transferencia",
-    "origen": "historico",
-    "id": 188,
-    "created_at": "2026-12-30T04:05:15.807Z",
-    "updated_at": "2026-12-30T04:05:15.807Z"
-  },
-  {
-    "fecha": "2026-01-23",
     "categoria_id": 8,
     "valor": 22325,
     "notas": "PEDI SPA · JOHANA · Transferencia",
